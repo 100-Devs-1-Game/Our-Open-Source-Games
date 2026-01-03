@@ -44,10 +44,9 @@ Paper Mario inspired Open World with turn based rpg combat
 
 ![Screenshot](screenshots/paper_town.png)
 
-
 [Repo](https://github.com/100-Devs-1-Game/PaperTown) | [itch.io](https://100devs.itch.io/paper-town) | [Discord](None)
  | [Game Design Document](https://docs.google.com/document/d/1kVX0mqqk9Km9ySKHk8CYTFbhVSoLgE-GDvlytgr337A/view)
-
+⚠️This repository uses [Git LFS](https://docs.github.com/repositories/working-with-files/managing-large-files/about-git-large-file-storage) ( Large File System ). You need to clone it using git ( Github Desktop App recommended ) in order for those files to be fetched automatically.
 
 
 ## The Typing Experiment
