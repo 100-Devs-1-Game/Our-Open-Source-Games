@@ -20,7 +20,7 @@ Buckshot Roulette with different types of bullets
 ![Screenshot](screenshots/dragon_fire.png)
 
 
-[Repo](https://github.com/100-Devs-1-Game/DragonDragonFireFire) | [itch.io](https://100devs.itch.io/dragon-dragon-fire-fire) | [Discord](https://discord.com/channels/1393033395298373643/1418607460998058186)
+[Repo](https://github.com/100-Devs-1-Game/DragonDragonFireFire) | [itch.io](https://100devs.itch.io/dragon-dragon-fire-fire) | [Discord](https://discord.com/channels/1393033395298373643/1418607460998058186) | [Steam](https://store.steampowered.com/app/4177670/Dragon_Dragon_Fire_Fire_Deluxe)
 
 
 
