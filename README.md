@@ -1,5 +1,8 @@
 # Our Games
 
+# New community announcement
+You can find our new community-driven Hobby Game Development Studio and non-profit Publisher for free and open-source games, *The Free Game Society*, [here](https://discord.gg/GmxX2Dw3XM) 
+
 ## Six ways to suffer
 
 Buckshot Roulette with different types of bullets
